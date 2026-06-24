@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy | Checkout</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="checkout-page">
+
+    <header>
+
+        <div class="logo">
+            <h2>ShopEasy</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="checkout.html" class="active">Checkout</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="icons">
+            <span>🔍</span>
+            <span>❤</span>
+            <span>🛒</span>
+        </div>
+
+    </header>
+
+    <section class="breadcrumb">
+
+        <p>Home / Cart / Checkout</p>
+
+    </section>
+
+    <section class="checkout">
+
+        <div class="billing-details">
+
+            <h2>Billing Details</h2>
+
+            <form>
+
+                <div class="input-group">
+
+                    <div>
+
+                        <label>First Name</label>
+
+                        <input type="text" placeholder="Enter First Name" required>
+
+                    </div>
+
+                    <div>
+
+                        <label>Last Name</label>
+
+                        <input type="text" placeholder="Enter Last Name" required>
+
+                    </div>
+
+                </div>
+
+                <label>Email Address</label>
+
+                <input type="email" placeholder="example@email.com" required>
+
+                <label>Phone Number</label>
+
+                <input type="tel" placeholder="+91 9876543210" required>
+
+                <label>Street Address</label>
+
+                <input type="text" placeholder="House No, Street Name" required>
+
+                <div class="input-group">
+
+                    <div>
+
+                        <label>City</label>
+
+                        <input type="text" placeholder="City" required>
+
+                    </div>
+
+                    <div>
+
+                        <label>State</label>
+
+                        <input type="text" placeholder="State" required>
+
+                    </div>
+
+                </div>
+
+                <div class="input-group">
+
+                    <div>
+
+                        <label>PIN Code</label>
+
+                        <input type="text" placeholder="600001" required>
+
+                    </div>
+
+                    <div>
+
+                        <label>Country</label>
+
+                        <input type="text" value="India" required>
+
+                    </div>
+
+                </div>
+                <label>Shipping Address</label>
+
+                <textarea rows="5" placeholder="Enter your complete shipping address"></textarea>
+
+                <label>Order Notes</label>
+
+                <textarea rows="4" placeholder="Additional information (optional)"></textarea>
+
+            </form>
+
+        </div>
+
+        <div class="order-summary">
+
+            <h2>Your Order</h2>
+
+            <div class="order-item">
+                <span>Running Shoes</span>
+                <span>$99</span>
+            </div>
+
+            <div class="order-item">
+                <span>Smart Watch</span>
+                <span>$149</span>
+            </div>
+
+            <div class="order-item">
+                <span>Wireless Headphones</span>
+                <span>$89</span>
+            </div>
+
+            <hr>
+
+            <div class="order-item">
+                <span>Subtotal</span>
+                <span>$337</span>
+            </div>
+
+            <div class="order-item">
+                <span>Shipping</span>
+                <span>$15</span>
+            </div>
+
+            <div class="order-item">
+                <span>Tax</span>
+                <span>$18</span>
+            </div>
+
+            <hr>
+
+            <div class="order-item total">
+                <strong>Total</strong>
+                <strong>$370</strong>
+            </div>
+
+            <div class="payment-method">
+
+                <h2>Payment Method</h2>
+
+                <label class="payment-option">
+
+                    <input type="radio" name="payment" checked>
+
+                    Credit / Debit Card
+
+                </label>
+
+                <label class="payment-option">
+
+                    <input type="radio" name="payment">
+
+                    UPI Payment
+
+                </label>
+
+                <label class="payment-option">
+
+                    <input type="radio" name="payment">
+
+                    Net Banking
+
+                </label>
+
+                <label class="payment-option">
+
+                    <input type="radio" name="payment">
+
+                    Cash On Delivery
+
+                </label>
+
+                <div class="card-details">
+
+                    <label>Card Holder Name</label>
+
+                    <input type="text" placeholder="Enter Card Holder Name">
+
+                    <label>Card Number</label>
+
+                    <input type="text" placeholder="1234 5678 9012 3456">
+
+                    <div class="input-group">
+
+                        <div>
+
+                            <label>Expiry Date</label>
+
+                            <input type="text" placeholder="MM/YY">
+
+                        </div>
+
+                        <div>
+
+                            <label>CVV</label>
+
+                            <input type="password" placeholder="123">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <button class="place-order-btn">
+                    Place Order
+                </button>
+
+            </div>
+
+        </div>
+        <footer>
+
+            <div class="footer-content">
+
+                <div>
+                    <h3>ShopEasy</h3>
+                    <p>Your trusted online shopping partner.</p>
+                </div>
+
+                <div>
+                    <h3>Quick Links</h3>
+                    <p><a href="index.html">Home</a></p>
+                    <p><a href="shop.html">Shop</a></p>
+                    <p><a href="about.html">About</a></p>
+                    <p><a href="contact.html">Contact</a></p>
+                </div>
+
+                <div>
+                    <h3>Customer Care</h3>
+                    <p>Help Center</p>
+                    <p>Returns</p>
+                    <p>Shipping</p>
+                    <p>Privacy Policy</p>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <p class="copy">
+                © 2026 ShopEasy. All Rights Reserved.
+            </p>
+
+        </footer>
+
+</body>
+
+</html>
